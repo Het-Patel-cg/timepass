@@ -9,9 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/auth.css" />
-  <script src="/data.js" defer></script>
-  <script src="/auth.js" defer></script>
+  <link rel="stylesheet" href="./auth.css" />
+  <script src="/shared/data.js" defer></script>
+  <script src="./auth.js" defer></script>
 </head>
 <body class="auth-body" id="page-login">
   <!-- Subtle Animated Dark Ambient Background -->
@@ -29,8 +29,8 @@
       </a>
       <nav class="auth-nav" aria-label="Authentication navigation">
         <a href="/index.html" class="auth-nav-link">Overview</a>
-        <a href="/login.html" class="auth-nav-link is-current">Sign In</a>
-        <a href="/signup.html" class="auth-nav-link">Create Account</a>
+        <a href="/auth/login.html" class="auth-nav-link is-current">Sign In</a>
+        <a href="/auth/signup.html" class="auth-nav-link">Create Account</a>
       </nav>
     </div>
   </header>
@@ -135,7 +135,7 @@
         </form>
 
         <div class="auth-footer-links">
-          <span>New team member? <a href="/signup.html" class="auth-inline-link">Create an employee account</a></span>
+          <span>New team member? <a href="/auth/signup.html" class="auth-inline-link">Create an employee account</a></span>
           <a href="/index.html" class="auth-inline-link">Back to overview</a>
         </div>
       </section>

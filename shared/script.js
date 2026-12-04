@@ -118,7 +118,7 @@ function makeDetailCard(labelText, valueText) {
    -------------------------------------------------------------------------- */
 function signOutCurrentSession() {
   var logoutUrl =
-    "/logout.html?role=" +
+    "/auth/logout.html?role=" +
     encodeURIComponent(currentRoleId) +
     "&name=" +
     encodeURIComponent(activeUserName) +

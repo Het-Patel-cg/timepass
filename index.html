@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css" />
-  <link rel="stylesheet" href="/home.css" />
-  <link rel="stylesheet" href="/warnings.css" />
-  <script src="/data.js" defer></script>
-  <script src="/script.js" defer></script>
+  <link rel="stylesheet" href="/shared/style.css" />
+  <link rel="stylesheet" href="/home/home.css" />
+  <link rel="stylesheet" href="/home/warnings.css" />
+  <script src="/shared/data.js" defer></script>
+  <script src="/shared/script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -30,11 +30,11 @@
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="/about.html" class="nav-link">About</a>
-        <a href="/services.html" class="nav-link">Services</a>
-        <a href="/features.html" class="nav-link">Features</a>
-        <a href="/faq.html" class="nav-link">FAQ</a>
-        <a href="/contact.html" class="nav-link">Contact</a>
+        <a href="/about/about.html" class="nav-link">About</a>
+        <a href="/services/services.html" class="nav-link">Services</a>
+        <a href="/features/features.html" class="nav-link">Features</a>
+        <a href="/faq/faq.html" class="nav-link">FAQ</a>
+        <a href="/contact/contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="header-action">
@@ -58,7 +58,7 @@
             </p>
             <div class="hero-actions">
               <a href="#workspace" class="btn btn-primary btn-lg">Open Live RBAC Workspace</a>
-              <a href="/login.html" class="btn btn-secondary btn-lg">Sign In by Role</a>
+              <a href="/auth/login.html" class="btn btn-secondary btn-lg">Sign In by Role</a>
             </div>
             <p class="hero-meta-note">
               Client-side interactive simulation &middot; Least Privilege RBAC &middot; Explained Denials &middot; Real-Time Audit Trail
@@ -114,7 +114,7 @@
             </p>
           </div>
           <div class="workspace-quick-actions">
-            <a href="/login.html" class="btn btn-secondary">Switch Login</a>
+            <a href="/auth/login.html" class="btn btn-secondary">Switch Login</a>
             <button type="button" class="btn btn-warning" id="btn-simulate-anomaly" onclick="simulateBulkAccess()">
               Simulate Excessive Access
             </button>
@@ -336,7 +336,7 @@
         </div>
 
         <div class="explore-grid">
-          <a href="/about.html" class="explore-card">
+          <a href="/about/about.html" class="explore-card">
             <p class="editorial-num mono-text">01</p>
             <h3 class="card-title">About ClearGate &rarr;</h3>
             <p class="card-body">
@@ -344,7 +344,7 @@
             </p>
           </a>
 
-          <a href="/services.html" class="explore-card">
+          <a href="/services/services.html" class="explore-card">
             <p class="editorial-num mono-text">02</p>
             <h3 class="card-title">Governance Services &rarr;</h3>
             <p class="card-body">
@@ -352,7 +352,7 @@
             </p>
           </a>
 
-          <a href="/features.html" class="explore-card">
+          <a href="/features/features.html" class="explore-card">
             <p class="editorial-num mono-text">03</p>
             <h3 class="card-title">Security Features &rarr;</h3>
             <p class="card-body">
@@ -360,7 +360,7 @@
             </p>
           </a>
 
-          <a href="/testimonials.html" class="explore-card">
+          <a href="/testimonials/testimonials.html" class="explore-card">
             <p class="editorial-num mono-text">04</p>
             <h3 class="card-title">Customer Outcomes &rarr;</h3>
             <p class="card-body">
@@ -389,26 +389,26 @@
           <h3 class="footer-heading">Platform Pages</h3>
           <ul class="footer-list">
             <li><a href="/index.html">Live RBAC Workspace</a></li>
-            <li><a href="/about.html">About ClearGate</a></li>
-            <li><a href="/services.html">Governance Services</a></li>
-            <li><a href="/features.html">Security Features</a></li>
+            <li><a href="/about/about.html">About ClearGate</a></li>
+            <li><a href="/services/services.html">Governance Services</a></li>
+            <li><a href="/features/features.html">Security Features</a></li>
           </ul>
         </div>
 
         <div class="footer-links-col">
           <h3 class="footer-heading">Resources &amp; Support</h3>
           <ul class="footer-list">
-            <li><a href="/testimonials.html">Customer Testimonials</a></li>
-            <li><a href="/faq.html">Frequently Asked Questions</a></li>
-            <li><a href="/contact.html">Contact Architecture Team</a></li>
-            <li><a href="/login.html">Employee Sign In</a></li>
+            <li><a href="/testimonials/testimonials.html">Customer Testimonials</a></li>
+            <li><a href="/faq/faq.html">Frequently Asked Questions</a></li>
+            <li><a href="/contact/contact.html">Contact Architecture Team</a></li>
+            <li><a href="/auth/login.html">Employee Sign In</a></li>
           </ul>
         </div>
 
         <div class="footer-links-col">
           <h3 class="footer-heading">Account &amp; Roles</h3>
           <ul class="footer-list">
-            <li><a href="/signup.html">Create Employee Account</a></li>
+            <li><a href="/auth/signup.html">Create Employee Account</a></li>
             <li><button type="button" class="footer-role-link" onclick="jumpToRole('agent')">Preview Support Agent</button></li>
             <li><button type="button" class="footer-role-link" onclick="jumpToRole('billing')">Preview Billing Staff</button></li>
             <li><button type="button" class="footer-role-link" onclick="signOutCurrentSession()">Sign Out Session</button></li>
