@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Employee Account &mdash; ClearGate Access Governance</title>
+  <meta name="description" content="Register an employee account on ClearGate with role-based least-privilege access across customer calls, locations, bills, and identity records." />
+  <link rel="icon" type="image/png" href="/assets/aistudio/image_0b02346a.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/auth.css" />
+  <script src="/data.js" defer></script>
+  <script src="/auth.js" defer></script>
+</head>
+<body class="auth-body" id="page-signup">
+  <!-- Subtle Animated Dark Ambient Background -->
+  <div class="auth-ambient" aria-hidden="true">
+    <div class="auth-ambient-grid"></div>
+    <div class="auth-ambient-orb orb-primary"></div>
+    <div class="auth-ambient-orb orb-secondary"></div>
+  </div>
+
+  <!-- Minimal Top Navigation -->
+  <header class="auth-topbar">
+    <div class="auth-topbar-inner">
+      <a href="/index.html" class="auth-brand-logo-link">
+        <img src="/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." class="auth-brand-logo-img" />
+      </a>
+      <nav class="auth-nav" aria-label="Authentication navigation">
+        <a href="/index.html" class="auth-nav-link">Overview</a>
+        <a href="/login.html" class="auth-nav-link">Sign In</a>
+        <a href="/signup.html" class="auth-nav-link is-current">Create Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-split">
+      <!-- Left Editorial Dark Visual Card -->
+      <aside class="auth-visual-panel" aria-label="ClearGate onboarding governance">
+        <img
+          src="/images/auth_dark_security_backdrop_1796361432971.jpg"
+          alt="Enterprise cybersecurity governance operations center in deep slate lighting"
+          class="auth-visual-img"
+          referrerpolicy="no-referrer"
+        />
+        <div class="auth-visual-scrim">
+          <p class="auth-visual-kicker">ONBOARDING WITH LEAST PRIVILEGE</p>
+          <h1 class="auth-visual-title">Assign exact data boundaries on day one.</h1>
+          <p class="auth-visual-copy">
+            Every new ClearGate account inherits a verified department role immediately at signup. No employee ever starts with unrestricted access to financial records or customer ID documents.
+          </p>
+          <div class="auth-pillars">
+            <p class="auth-pillar-item">
+              <strong>Zero Over-Exposure</strong>
+              Permissions map strictly to Support, Billing, Team Lead, or Engineering.
+            </p>
+            <p class="auth-pillar-item">
+              <strong>Complete Auditability</strong>
+              Every view, denial, and escalation binds to your unique staff ID.
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Dark Animated Signup Card -->
+      <section class="auth-card" aria-labelledby="signup-heading">
+        <div class="auth-card-header">
+          <p class="auth-kicker">Employee Registration</p>
+          <h2 id="signup-heading" class="auth-heading">Create your ClearGate account</h2>
+          <p class="auth-subtext">
+            Enter your employee profile and select the department role governing your customer workspace.
+          </p>
+        </div>
+
+        <!-- Role Selection Cards -->
+        <div class="role-select-section">
+          <span class="field-label">1. Assign Department Role</span>
+          <div class="role-card-grid" role="group" aria-label="Assign employee role">
+            <button type="button" class="role-choice-card is-selected" id="auth-role-agent" onclick="selectAuthRole('agent')">
+              <span class="role-choice-title">Support Agent</span>
+              <span class="role-choice-meta">Calls: Full &middot; Bills &amp; IDs: Restricted</span>
+            </button>
+            <button type="button" class="role-choice-card" id="auth-role-billing" onclick="selectAuthRole('billing')">
+              <span class="role-choice-title">Billing Specialist</span>
+              <span class="role-choice-meta">Bills: Full &middot; Calls: Restricted</span>
+            </button>
+            <button type="button" class="role-choice-card" id="auth-role-teamlead" onclick="selectAuthRole('teamlead')">
+              <span class="role-choice-title">Team Lead</span>
+              <span class="role-choice-meta">Team Calls &middot; Bills: Limited</span>
+            </button>
+            <button type="button" class="role-choice-card" id="auth-role-engineer" onclick="selectAuthRole('engineer')">
+              <span class="role-choice-title">Systems Engineer</span>
+              <span class="role-choice-meta">Routing Only &middot; PII Restricted</span>
+            </button>
+          </div>
+        </div>
+
+        <form class="auth-form" id="signup-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="signup-name" class="field-label">Full Name</label>
+              <input
+                type="text"
+                id="signup-name"
+                class="auth-input"
+                placeholder="e.g., Jordan Patel"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="signup-staff-id" class="field-label">Employee ID</label>
+              <input
+                type="text"
+                id="signup-staff-id"
+                class="auth-input"
+                value="AGT-512"
+                placeholder="e.g., AGT-512"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-email" class="field-label">Work Email</label>
+            <input
+              type="email"
+              id="signup-email"
+              class="auth-input"
+              placeholder="jordan.patel@company.com"
+              required
+            />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="signup-password" class="field-label">Password</label>
+              <input
+                type="password"
+                id="signup-password"
+                class="auth-input"
+                placeholder="Minimum 6 characters"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="signup-confirm" class="field-label">Confirm Password</label>
+              <input
+                type="password"
+                id="signup-confirm"
+                class="auth-input"
+                placeholder="Re-enter password"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="scope-preview-bar" id="signup-scope-preview">
+            <strong>Assigned Policy Scope:</strong> Full Calls &middot; Limited Locations &middot; Bills &amp; IDs Restricted
+          </div>
+
+          <div id="signup-feedback" class="auth-feedback-host" aria-live="polite"></div>
+
+          <button type="submit" class="auth-btn auth-btn-primary">Create Account &amp; Enter Workspace &rarr;</button>
+        </form>
+
+        <div class="auth-footer-links">
+          <span>Already registered? <a href="/login.html" class="auth-inline-link">Sign in to your account</a></span>
+          <a href="/index.html" class="auth-inline-link">Back to overview</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

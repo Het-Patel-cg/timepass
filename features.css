@@ -1,0 +1,114 @@
+/* ==========================================================================
+   ClearGate — Features Page Stylesheet (features.css)
+   Used exclusively by features.html.
+   ========================================================================== */
+
+.features-section {
+  padding: 72px 0;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.features-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.concepts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.concept-item {
+  padding: 24px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  transition:
+    border-color var(--dur-fast) var(--ease-settle),
+    transform var(--dur-fast) var(--ease-settle);
+}
+
+.concept-item:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.concept-title {
+  margin: 0 0 10px 0;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.concept-desc {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.policy-spec-card {
+  padding: 28px;
+  background-color: var(--bg-code);
+  color: #f8fafc;
+  border-radius: var(--radius-md);
+}
+
+.spec-title {
+  margin: 0 0 10px 0;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.spec-intro {
+  margin: 0 0 18px 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+.spec-steps-list {
+  list-style: none;
+  margin: 0 0 24px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.spec-steps-list strong {
+  color: #ffffff;
+}
+
+.spec-output {
+  padding-top: 18px;
+  border-top: 1px solid #334155;
+}
+
+.spec-output-label {
+  margin: 0 0 12px 0;
+  font-size: 14.5px;
+  color: #cbd5e1;
+}
+
+@media (max-width: 1120px) {
+  .features-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .concepts-grid {
+    grid-template-columns: 1fr;
+  }
+}

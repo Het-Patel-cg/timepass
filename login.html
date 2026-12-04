@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Sign In &mdash; ClearGate Access Governance</title>
+  <meta name="description" content="Sign in to ClearGate with your assigned employee role to access your least-privilege customer management workspace." />
+  <link rel="icon" type="image/png" href="/assets/aistudio/image_0b02346a.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/auth.css" />
+  <script src="/data.js" defer></script>
+  <script src="/auth.js" defer></script>
+</head>
+<body class="auth-body" id="page-login">
+  <!-- Subtle Animated Dark Ambient Background -->
+  <div class="auth-ambient" aria-hidden="true">
+    <div class="auth-ambient-grid"></div>
+    <div class="auth-ambient-orb orb-primary"></div>
+    <div class="auth-ambient-orb orb-secondary"></div>
+  </div>
+
+  <!-- Minimal 3-Zone Top Navigation -->
+  <header class="auth-topbar">
+    <div class="auth-topbar-inner">
+      <a href="/index.html" class="auth-brand-logo-link">
+        <img src="/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." class="auth-brand-logo-img" />
+      </a>
+      <nav class="auth-nav" aria-label="Authentication navigation">
+        <a href="/index.html" class="auth-nav-link">Overview</a>
+        <a href="/login.html" class="auth-nav-link is-current">Sign In</a>
+        <a href="/signup.html" class="auth-nav-link">Create Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-split">
+      <!-- Left Editorial Dark Visual Card -->
+      <aside class="auth-visual-panel" aria-label="ClearGate security overview">
+        <img
+          src="/images/auth_dark_security_backdrop_1796361432971.jpg"
+          alt="Enterprise cybersecurity operations center with dark architectural glass and monitoring consoles"
+          class="auth-visual-img"
+          referrerpolicy="no-referrer"
+        />
+        <div class="auth-visual-scrim">
+          <p class="auth-visual-kicker">LEAST-PRIVILEGE GATEWAY</p>
+          <h1 class="auth-visual-title">Role-bound access before a single record loads.</h1>
+          <p class="auth-visual-copy">
+            Authenticate with your department role to enter ClearGate. Your workspace automatically filters Customer Calls, Locations, Billing Records, and ID Documents while logging every interaction.
+          </p>
+          <div class="auth-pillars">
+            <p class="auth-pillar-item">
+              <strong>Explained Denials</strong>
+              Every restricted tab states the exact role policy and owner.
+            </p>
+            <p class="auth-pillar-item">
+              <strong>Anomaly Monitoring</strong>
+              Unusual record bursts trigger immediate administrator alerts.
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Dark Animated Login Card -->
+      <section class="auth-card" aria-labelledby="login-heading">
+        <div class="auth-card-header">
+          <p class="auth-kicker">Employee Authentication</p>
+          <h2 id="login-heading" class="auth-heading">Sign in to ClearGate</h2>
+          <p class="auth-subtext">
+            Select your assigned role below &mdash; credentials auto-fill for quick role testing, or enter your own work email.
+          </p>
+        </div>
+
+        <!-- Role Selection Cards -->
+        <div class="role-select-section">
+          <span class="field-label">1. Select Employee Role</span>
+          <div class="role-card-grid" role="group" aria-label="Choose employee role">
+            <button type="button" class="role-choice-card is-selected" id="auth-role-agent" onclick="selectAuthRole('agent')">
+              <span class="role-choice-title">Support Agent</span>
+              <span class="role-choice-meta">Calls: Full &middot; Bills &amp; IDs: Restricted</span>
+            </button>
+            <button type="button" class="role-choice-card" id="auth-role-billing" onclick="selectAuthRole('billing')">
+              <span class="role-choice-title">Billing Specialist</span>
+              <span class="role-choice-meta">Bills: Full &middot; Calls: Restricted</span>
+            </button>
+            <button type="button" class="role-choice-card" id="auth-role-teamlead" onclick="selectAuthRole('teamlead')">
+              <span class="role-choice-title">Team Lead</span>
+              <span class="role-choice-meta">Team Calls &middot; Bills: Limited</span>
+            </button>
+            <button type="button" class="role-choice-card" id="auth-role-engineer" onclick="selectAuthRole('engineer')">
+              <span class="role-choice-title">Systems Engineer</span>
+              <span class="role-choice-meta">Routing Only &middot; PII Restricted</span>
+            </button>
+          </div>
+        </div>
+
+        <form class="auth-form" id="login-form" novalidate>
+          <div class="form-group">
+            <label for="login-email" class="field-label">Work Email</label>
+            <input
+              type="email"
+              id="login-email"
+              class="auth-input"
+              value="maya.lin@cleargate.demo"
+              placeholder="name@company.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="login-password" class="field-label">Password</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="login-password"
+                class="auth-input"
+                value="ClearGate#2026"
+                placeholder="Enter your password"
+                required
+              />
+              <button type="button" class="toggle-pass-btn" id="toggle-login-pass">Show</button>
+            </div>
+          </div>
+
+          <div class="scope-preview-bar" id="login-scope-preview">
+            <strong>Active Permission Preview:</strong> Full Calls &middot; Limited Locations &middot; Bills &amp; IDs Restricted
+          </div>
+
+          <div id="login-feedback" class="auth-feedback-host" aria-live="polite"></div>
+
+          <button type="submit" class="auth-btn auth-btn-primary">Sign In to Workspace &rarr;</button>
+        </form>
+
+        <div class="auth-footer-links">
+          <span>New team member? <a href="/signup.html" class="auth-inline-link">Create an employee account</a></span>
+          <a href="/index.html" class="auth-inline-link">Back to overview</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

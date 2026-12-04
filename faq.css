@@ -1,0 +1,69 @@
+/* ==========================================================================
+   ClearGate — FAQ Page Stylesheet (faq.css)
+   Used exclusively by faq.html.
+   ========================================================================== */
+
+.faq-section {
+  padding: 72px 0;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 900px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-canvas);
+  overflow: hidden;
+  transition: border-color var(--dur-fast) var(--ease-settle);
+}
+
+.faq-item:hover {
+  border-color: var(--border-strong);
+}
+
+.faq-heading {
+  margin: 0;
+}
+
+.faq-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 20px 24px;
+  border: 0;
+  background-color: transparent;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink-primary);
+  cursor: pointer;
+}
+
+.faq-icon {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.faq-panel {
+  padding: 0 24px 22px 24px;
+  font-size: 16.5px;
+  line-height: 1.72;
+  color: var(--ink-secondary);
+}
+
+.faq-panel p {
+  margin: 0;
+}

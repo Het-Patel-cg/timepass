@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ &mdash; ClearGate Access Governance</title>
+  <meta name="description" content="Frequently asked questions about role-based permissions, explained access restrictions, and unusual access warnings in ClearGate." />
+  <link rel="icon" type="image/png" href="/assets/aistudio/image_0b02346a.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/faq.css" />
+  <script src="/data.js" defer></script>
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="/index.html" class="brand-logo-link">
+        <img src="/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="/about.html" class="nav-link">About</a>
+        <a href="/services.html" class="nav-link">Services</a>
+        <a href="/features.html" class="nav-link">Features</a>
+        <a href="/faq.html" class="nav-link is-active">FAQ</a>
+        <a href="/contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-action">
+        <a href="/login.html" class="btn btn-primary">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Common Questions</p>
+          <h1 id="faq-heading" class="section-title">Frequently asked questions</h1>
+          <p class="section-lead">
+            Clear answers on how role permissions, restricted notices, and unusual access detection work together.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item">
+            <h2 class="faq-heading">
+              <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="true" aria-controls="faq-panel-1">
+                <span>How does the system decide what each employee role can see?</span>
+                <span class="faq-icon" id="faq-icon-1" aria-hidden="true">&minus;</span>
+              </button>
+            </h2>
+            <div class="faq-panel" id="faq-panel-1">
+              <p>
+                Every authenticated employee session carries an assigned role (Support Agent, Billing Staff, Team Lead, or Systems Engineer). Before rendering any customer tab, ClearGate checks the RBAC Policy Matrix and returns either Full access, Limited field-redacted access, or a Restricted notice.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h2 class="faq-heading">
+              <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Why explain hidden data instead of simply removing the tab from the interface?</span>
+                <span class="faq-icon" id="faq-icon-2" aria-hidden="true">+</span>
+              </button>
+            </h2>
+            <div class="faq-panel" id="faq-panel-2" hidden>
+              <p>
+                Silently hiding tabs confuses employees when customers ask cross-department questions, leading to unnecessary IT bug tickets or unsafe password sharing. Showing a clear <strong>Access Restricted</strong> card communicates the exact role boundary and provides a formal, logged escalation path.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h2 class="faq-heading">
+              <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>What triggers an Unusual Access Activity warning?</span>
+                <span class="faq-icon" id="faq-icon-3" aria-hidden="true">+</span>
+              </button>
+            </h2>
+            <div class="faq-panel" id="faq-panel-3" hidden>
+              <p>
+                In the live workspace simulation, a warning automatically triggers when an employee inspects more than <strong>5 distinct customer records</strong> in a single session or attempts to open <strong>3 or more restricted data domains</strong> outside their assigned role. You can also test this immediately using the <em>Simulate Excessive Access</em> button.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h2 class="faq-heading">
+              <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Why do Systems Engineers have restricted access to customer IDs and bills?</span>
+                <span class="faq-icon" id="faq-icon-4" aria-hidden="true">+</span>
+              </button>
+            </h2>
+            <div class="faq-panel" id="faq-panel-4" hidden>
+              <p>
+                Under the Least Privilege Principle, engineers troubleshoot infrastructure latency, data routing regions, and system health &mdash; not customer payment cards or passport scans. ClearGate limits engineers to anonymized routing metadata while shielding personal and financial records.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h2 class="faq-heading">
+              <button type="button" class="faq-trigger" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
+                <span>Can administrators preview changes to role permissions live?</span>
+                <span class="faq-icon" id="faq-icon-5" aria-hidden="true">+</span>
+              </button>
+            </h2>
+            <div class="faq-panel" id="faq-panel-5" hidden>
+              <p>
+                Yes. Use the interactive <strong>Administrator Permission Matrix</strong> on the main workspace page to toggle any role&rsquo;s access level between Full, Limited, and Restricted. The active customer view and audit trail update instantaneously.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h2 class="faq-heading">
+              <button type="button" class="faq-trigger" id="faq-btn-6" aria-expanded="false" aria-controls="faq-panel-6">
+                <span>Is any real customer data stored or sent to an external server in this demo?</span>
+                <span class="faq-icon" id="faq-icon-6" aria-hidden="true">+</span>
+              </button>
+            </h2>
+            <div class="faq-panel" id="faq-panel-6" hidden>
+              <p>
+                No. All customer records, authentication personas, policy rules, audio samples, and audit logs are self-contained front-end sample data running strictly inside your browser with pure HTML5, CSS3, and Vanilla JavaScript.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/index.html" class="brand-logo-link">
+            <img src="/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." class="footer-logo-img" />
+          </a>
+          <p class="footer-summary">
+            One customer database, different levels of access, complete accountability. Built with pure HTML5, CSS3, and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Platform Pages</h3>
+          <ul class="footer-list">
+            <li><a href="/index.html">Live RBAC Workspace</a></li>
+            <li><a href="/about.html">About ClearGate</a></li>
+            <li><a href="/services.html">Governance Services</a></li>
+            <li><a href="/features.html">Security Features</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Resources &amp; Support</h3>
+          <ul class="footer-list">
+            <li><a href="/testimonials.html">Customer Testimonials</a></li>
+            <li><a href="/faq.html">Frequently Asked Questions</a></li>
+            <li><a href="/contact.html">Contact Architecture Team</a></li>
+            <li><a href="/login.html">Employee Sign In</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Account</h3>
+          <ul class="footer-list">
+            <li><a href="/login.html">Sign In by Role</a></li>
+            <li><a href="/signup.html">Create Employee Account</a></li>
+            <li><a href="/logout.html">Sign Out Page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; 2026 ClearGate Access Governance &middot; Front-End Interactive Demonstration
+        </p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

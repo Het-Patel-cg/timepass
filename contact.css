@@ -1,0 +1,97 @@
+/* ==========================================================================
+   ClearGate — Contact Page Stylesheet (contact.css)
+   Used exclusively by contact.html.
+   ========================================================================== */
+
+.contact-section {
+  padding: 72px 0;
+  background-color: var(--bg-canvas);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.contact-details {
+  margin: 28px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-detail-row {
+  padding-top: 16px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.contact-detail-row dt {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
+.contact-detail-row dd {
+  margin: 0;
+  font-size: 16.5px;
+  color: var(--ink-primary);
+}
+
+.contact-form {
+  padding: 32px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.form-field {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.form-submit-btn {
+  width: 100%;
+}
+
+.contact-feedback {
+  margin-top: 18px;
+}
+
+.feedback-box {
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 15.5px;
+  line-height: 1.55;
+  animation: fadeSlideIn 180ms var(--ease-settle);
+}
+
+.feedback-success {
+  background-color: var(--status-allow-bg);
+  border: 1px solid var(--status-allow-border);
+  color: var(--status-allow);
+}
+
+.feedback-error {
+  background-color: var(--status-deny-bg);
+  border: 1px solid var(--status-deny-border);
+  color: var(--status-deny);
+}
+
+@media (max-width: 860px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

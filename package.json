@@ -1,0 +1,15 @@
+{
+  "name": "cleargate-rbac-portal",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "rm -rf dist && mkdir -p dist && cp *.html *.css *.js dist/ && cp -r public/* dist/",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "node --check data.js && node --check script.js && node --check auth.js"
+  },
+  "dependencies": {
+    "vite": "^8.3.0"
+  }
+}

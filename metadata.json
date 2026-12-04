@@ -1,0 +1,6 @@
+{
+  "name": "ClearGate — Role-Based Customer Access & Governance System",
+  "description": "A secure, role-based customer management and access governance web platform demonstrating RBAC permissions, transparent access restriction explanations, audit trails, and real-time anomaly warnings using pure HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

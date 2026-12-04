@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security Features &amp; Architecture &mdash; ClearGate</title>
+  <meta name="description" content="Explore ClearGate security features including Role-Based Access Control, authentication, authorization, data privacy, audit logging, and anomaly detection." />
+  <link rel="icon" type="image/png" href="/assets/aistudio/image_0b02346a.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/features.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="/index.html" class="brand-logo-link">
+        <img src="/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="/about.html" class="nav-link">About</a>
+        <a href="/services.html" class="nav-link">Services</a>
+        <a href="/features.html" class="nav-link is-active">Features</a>
+        <a href="/faq.html" class="nav-link">FAQ</a>
+        <a href="/contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-action">
+        <a href="/login.html" class="btn btn-primary">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="features-section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Technical Architecture</p>
+          <h1 id="features-heading" class="section-title">How ClearGate enforces least privilege from login to audit</h1>
+          <p class="section-lead">
+            Every security mechanism maps directly from employee intent to a visible, verifiable interface rule.
+          </p>
+        </div>
+
+        <div class="features-layout">
+          <div class="concepts-grid">
+            <article class="concept-item">
+              <h2 class="concept-title">Role-Based Access Control</h2>
+              <p class="concept-desc">Permissions bind to functional roles (Agent, Billing, Team Lead, Engineer) rather than ad-hoc individual exceptions.</p>
+            </article>
+            <article class="concept-item">
+              <h2 class="concept-title">Authentication Verification</h2>
+              <p class="concept-desc">Every active session establishes verified employee identity and staff code (e.g., <code>AGT-204</code>) before rendering records.</p>
+            </article>
+            <article class="concept-item">
+              <h2 class="concept-title">Granular Authorization</h2>
+              <p class="concept-desc">Evaluates both domain access and field-level redaction so sensitive street addresses and card digits stay masked.</p>
+            </article>
+            <article class="concept-item">
+              <h2 class="concept-title">Data Privacy by Default</h2>
+              <p class="concept-desc">Identity documents and payment invoices default to deny-all unless an explicit least-privilege grant applies.</p>
+            </article>
+            <article class="concept-item">
+              <h2 class="concept-title">Audit Logging</h2>
+              <p class="concept-desc">Captures actor ID, customer ID, data domain, policy outcome, and timestamp for every view and denial.</p>
+            </article>
+            <article class="concept-item">
+              <h2 class="concept-title">Anomaly Detection</h2>
+              <p class="concept-desc">Flags unusual spikes when an employee inspects more than <var>N</var> = 5 distinct accounts or hits <var>R</var> &ge; 3 restricted tabs.</p>
+            </article>
+          </div>
+
+          <aside class="policy-spec-card" aria-label="Least Privilege Policy Summary">
+            <h2 class="spec-title">Least Privilege Decision Flow</h2>
+            <p class="spec-intro">
+              ClearGate evaluates every click in four simple, predictable stages before any customer record appears on screen:
+            </p>
+            <ol class="spec-steps-list">
+              <li><strong>1. Verify Session Role:</strong> Confirm employee ID and assigned role from Login or Signup.</li>
+              <li><strong>2. Check Policy Matrix:</strong> Look up whether the requested domain is <em>Full</em>, <em>Limited</em>, or <em>Restricted</em>.</li>
+              <li><strong>3. Render or Explain:</strong> Display scoped data, mask sensitive fields, or show a clear Access Restricted card explaining why.</li>
+              <li><strong>4. Log &amp; Monitor Volume:</strong> Record the action in the Audit Trail and warn if access exceeds normal thresholds.</li>
+            </ol>
+            <div class="spec-output">
+              <p class="spec-output-label">Ready to test live?</p>
+              <a href="/index.html#workspace" class="btn btn-primary">Open Interactive Workspace</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="/index.html" class="brand-logo-link">
+            <img src="/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." class="footer-logo-img" />
+          </a>
+          <p class="footer-summary">
+            One customer database, different levels of access, complete accountability. Built with pure HTML5, CSS3, and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Platform Pages</h3>
+          <ul class="footer-list">
+            <li><a href="/index.html">Live RBAC Workspace</a></li>
+            <li><a href="/about.html">About ClearGate</a></li>
+            <li><a href="/services.html">Governance Services</a></li>
+            <li><a href="/features.html">Security Features</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Resources &amp; Support</h3>
+          <ul class="footer-list">
+            <li><a href="/testimonials.html">Customer Testimonials</a></li>
+            <li><a href="/faq.html">Frequently Asked Questions</a></li>
+            <li><a href="/contact.html">Contact Architecture Team</a></li>
+            <li><a href="/login.html">Employee Sign In</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Account</h3>
+          <ul class="footer-list">
+            <li><a href="/login.html">Sign In by Role</a></li>
+            <li><a href="/signup.html">Create Employee Account</a></li>
+            <li><a href="/logout.html">Sign Out Page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; 2026 ClearGate Access Governance &middot; Front-End Interactive Demonstration
+        </p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
